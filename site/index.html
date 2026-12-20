@@ -449,6 +449,12 @@ html[data-theme="dark"] .topbar .links a:hover{color:#cde2ff}
 .hero .hero-poster small{color:#9ab4da;font-size:13px}
 .hero .hero-poster .product-poster-art,.gallery-tile .shot .product-poster-art{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain;object-position:center;background:#193a32;visibility:hidden;animation:none;z-index:2}
 .hero .hero-poster.has-artwork .product-poster-art.is-loaded,.gallery-tile .shot .product-poster-art.is-loaded{visibility:visible}
+:where(.hero .hero-poster,.gallery-tile .shot).forge-artwork:has(>.forge-wordmark.is-loaded):has(>.product-poster-art:not(.forge-wordmark).is-loaded){background:#080a10}
+:where(.hero .hero-poster,.gallery-tile .shot).forge-artwork:has(>.forge-wordmark.is-loaded):has(>.product-poster-art:not(.forge-wordmark).is-loaded)>:is(span,strong,small,.gallery-poster){visibility:hidden}
+.hero .hero-poster.forge-artwork .product-poster-art:not(.forge-wordmark),.gallery-tile .shot.forge-artwork .product-poster-art:not(.forge-wordmark){left:39%;width:61%;object-fit:cover;object-position:center 32%;background:#080a10}
+.hero .hero-poster .forge-wordmark,.gallery-tile .shot .forge-wordmark{inset:0 auto 0 3%;width:34%;height:100%;object-fit:contain;background:transparent;z-index:3}
+.hero .hero-poster:not(.forge-artwork) .forge-wordmark{display:none}
+.hero .hero-poster.forge-artwork:not(:has(>.forge-wordmark.is-loaded):has(>.product-poster-art:not(.forge-wordmark).is-loaded)) .product-poster-art,.gallery-tile .shot.forge-artwork:not(:has(>.forge-wordmark.is-loaded):has(>.product-poster-art:not(.forge-wordmark).is-loaded)) .product-poster-art{visibility:hidden}
 .philo-intro h2{font-size:clamp(29px,3.6vw,54px);letter-spacing:-.045em;line-height:1.3;max-width:900px}
 .philo-intro p{font-size:clamp(16px,1.7vw,23px);line-height:1.7;margin-top:12px;max-width:850px}
 .showroom .sec-head h2{font-size:clamp(34px,4.5vw,68px)}
@@ -466,7 +472,7 @@ html[data-theme="dark"] .topbar .links a:hover{color:#cde2ff}
 </nav>
 <main id="top">
 <section class="hero"><div class="container">
-<div class="hero-copy"><div class="eyebrow">AWKN / AWAKENED DECISION INTELLIGENCE</div><h1>命运如水流动，<br><em>你当不动如山。</em></h1><p class="subhead">在不确定的世界里，为你交付一套确定的坐标系。<span class="hero-definition">AI 逐渐能够代替一个人的能力乃至位置，人必须重新寻找自己在这个时代的位置。<br><br>AI 也能让一个人拥有过去需要整支团队才能获得的能力。<br><br><strong>AWKN 源于 AWAKEN——觉醒。</strong><br>看清未来，认清真我，借世界智慧破局，在 AI 时代开辟属于自己的新机会。</span></p><div class="actions"><a class="btn btn-primary" href="#philosophy">了解 AWKN <span>↗</span></a><a class="btn btn-outline" href="#ecosystem">查看产品 <span>↘</span></a></div></div><div class="stage" id="stage"><div class="stage-glow"></div><div class="orbit"></div><div class="orbit o2"></div><div class="hero-machine" id="hero-machine"><div class="machine-browser"><div class="window-chrome"><i></i><i></i><i></i><div class="address" id="hero-address">awkn.cn/game/</div></div><div class="site-screen hero-screen scaled-frame"><img id="hero-frame" class="product-static-shot" src="/awkn-home/preview-v14/assets/theater.png" alt="时空剧场公开页面截图" width="1100" height="693" decoding="async" fetchpriority="high"><div id="hero-product-poster" class="hero-poster" hidden><span></span><strong></strong><small></small><img id="hero-poster-art" class="product-poster-art" alt="" width="1920" height="1080" decoding="async"></div>
+<div class="hero-copy"><div class="eyebrow">AWKN / AWAKENED DECISION INTELLIGENCE</div><h1>命运如水流动，<br><em>你当不动如山。</em></h1><p class="subhead">在不确定的世界里，为你交付一套确定的坐标系。<span class="hero-definition">AI 逐渐能够代替一个人的能力乃至位置，人必须重新寻找自己在这个时代的位置。<br><br>AI 也能让一个人拥有过去需要整支团队才能获得的能力。<br><br><strong>AWKN 源于 AWAKEN——觉醒。</strong><br>看清未来，认清真我，借世界智慧破局，在 AI 时代开辟属于自己的新机会。</span></p><div class="actions"><a class="btn btn-primary" href="#philosophy">了解 AWKN <span>↗</span></a><a class="btn btn-outline" href="#ecosystem">查看产品 <span>↘</span></a></div></div><div class="stage" id="stage"><div class="stage-glow"></div><div class="orbit"></div><div class="orbit o2"></div><div class="hero-machine" id="hero-machine"><div class="machine-browser"><div class="window-chrome"><i></i><i></i><i></i><div class="address" id="hero-address">awkn.cn/game/</div></div><div class="site-screen hero-screen scaled-frame"><img id="hero-frame" class="product-static-shot" src="/awkn-home/preview-v14/assets/theater.png" alt="时空剧场公开页面截图" width="1100" height="693" decoding="async" fetchpriority="high"><div id="hero-product-poster" class="hero-poster" hidden><span></span><strong></strong><small></small><img id="hero-poster-art" class="product-poster-art" alt="" width="1920" height="1080" decoding="async"><img id="hero-poster-wordmark" class="product-poster-art forge-wordmark" alt="枢密院" width="900" height="676" decoding="async"></div>
 <div class="screen-shine"></div></div></div></div></div>
 </div><div class="container hero-product-bar">
 <a class="hero-open-link" id="hero-open-link" href="/game/" target="_blank" rel="noopener noreferrer">进入时空剧场 ↗</a>
@@ -562,7 +568,7 @@ html[data-theme="dark"] .topbar .links a:hover{color:#cde2ff}
 </div>
 </section>
 </main><footer class="footer"><div class="container"><div class="foot-head"><span>FROM THE LAB, INTO THE WORLD.<br>看清未来，认清真我，借世界智慧破局。</span><a href="#top">BACK TO TOP ↑</a></div><div class="giant" aria-label="AWKN LAB">AWKN LAB</div><div class="foot-bottom"><span>© 2026 AWKN LAB · OFFICIAL WEBSITE</span></div></div></footer>
-<script id="awkn-product-manifest" type="application/json">[{"id":"cosmo","name":"创意宇宙","short":"COSMO","group":"A","href":"/cosmo/","image":"/awkn-home/preview-v14/assets/cosmo.png","kind":"screenshot","source":"2026-10-27公开页面截图"},{"id":"mont","name":"MONT","short":"MONT","group":"A","href":"/mont/","image":"/awkn-home/preview-v14/assets/mont.png","kind":"screenshot","source":"2026-10-27公开页面截图"},{"id":"moli","name":"莫力 MOLI","short":"MOLI","group":"W","href":"/moli/","image":"/awkn-home/preview-v14/assets/moli.webp","kind":"screenshot","source":"此前公开页面截图；最新抓取为空"},{"id":"forge","name":"枢密院 FORGE","short":"FORGE","group":"K","href":"#forge","image":"","kind":"poster","source":"尚无独立公开页面；站内产品介绍","tagline":"把一件难决策的生意讲清楚","note":"产品介绍 · 站内查看"},{"id":"theater","name":"时空剧场","short":"THEATER","group":"K","href":"/game/","image":"/awkn-home/preview-v14/assets/theater.png","kind":"screenshot","source":"2026-10-27公开页面截图"},{"id":"direnjie","name":"狄仁杰","short":"DIRENJIE","group":"K","href":"/direnjie/","image":"/awkn-home/preview-v14/assets/direnjie.png","kind":"screenshot","source":"2026-10-27公开页面截图"},{"id":"win","name":"程掌柜 WIN","short":"WIN","group":"N","href":"/win/","image":"/awkn-home/preview-v14/assets/win.png","kind":"screenshot","source":"2026-10-27公开页面截图"},{"id":"gopai","name":"全球派 GOPAI","short":"GOPAI","group":"N","href":"https://gopai.com.cn/","image":"/awkn-home/preview-v14/assets/gopai.png","kind":"screenshot","source":"2026-10-27公开页面截图"},{"id":"ada","name":"阿搭 Ada","short":"ADA","group":"N","href":"https://key-ai.cn/ada/","image":"/awkn-home/assets/ada-product-poster.webp","kind":"poster","tagline":"品牌创意海报搭档","note":"品牌规范 · 可改初稿 · 设计师精修","source":"阿搭产品海报","imageAlt":"初稿交给阿搭，设计由你做主"}]</script>
+<script id="awkn-product-manifest" type="application/json">[{"id":"cosmo","name":"创意宇宙","short":"COSMO","group":"A","href":"/cosmo/","image":"/awkn-home/preview-v14/assets/cosmo.png","kind":"screenshot","source":"2026-10-27公开页面截图"},{"id":"mont","name":"MONT","short":"MONT","group":"A","href":"/mont/","image":"/awkn-home/preview-v14/assets/mont.png","kind":"screenshot","source":"2026-10-27公开页面截图"},{"id":"moli","name":"莫力 MOLI","short":"MOLI","group":"W","href":"/moli/","image":"/awkn-home/preview-v14/assets/moli.webp","kind":"screenshot","source":"此前公开页面截图；最新抓取为空"},{"id":"forge","name":"枢密院 FORGE","short":"FORGE","group":"K","href":"#forge","image":"/pri/brand/splash-01.webp","imageAlt":"枢密院星环群像","imageWidth":1122,"imageHeight":1402,"wordmark":"/pri/brand/splash-wordmark.webp","kind":"poster","source":"尚无独立公开页面；站内产品介绍","tagline":"把一件难决策的生意讲清楚","note":"产品介绍 · 站内查看"},{"id":"theater","name":"时空剧场","short":"THEATER","group":"K","href":"/game/","image":"/awkn-home/preview-v14/assets/theater.png","kind":"screenshot","source":"2026-10-27公开页面截图"},{"id":"direnjie","name":"狄仁杰","short":"DIRENJIE","group":"K","href":"/direnjie/","image":"/awkn-home/preview-v14/assets/direnjie.png","kind":"screenshot","source":"2026-10-27公开页面截图"},{"id":"win","name":"程掌柜 WIN","short":"WIN","group":"N","href":"/win/","image":"/awkn-home/preview-v14/assets/win.png","kind":"screenshot","source":"2026-10-27公开页面截图"},{"id":"gopai","name":"全球派 GOPAI","short":"GOPAI","group":"N","href":"https://gopai.com.cn/","image":"/awkn-home/preview-v14/assets/gopai.png","kind":"screenshot","source":"2026-10-27公开页面截图"},{"id":"ada","name":"阿搭 Ada","short":"ADA","group":"N","href":"https://key-ai.cn/ada/","image":"/awkn-home/assets/ada-product-poster.webp","kind":"poster","tagline":"品牌创意海报搭档","note":"品牌规范 · 可改初稿 · 设计师精修","source":"阿搭产品海报","imageAlt":"初稿交给阿搭，设计由你做主"}]</script>
 <script>
 (function(){
  var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -580,6 +586,7 @@ html[data-theme="dark"] .topbar .links a:hover{color:#cde2ff}
  var heroImg=document.getElementById("hero-frame");
  var heroPoster=document.getElementById("hero-product-poster");
  var heroArt=document.getElementById("hero-poster-art");
+ var heroWordmark=document.getElementById("hero-poster-wordmark");
  var heroAddr=document.getElementById("hero-address");
  var heroOpen=document.getElementById("hero-open-link");
  selector.innerHTML=products.map(function(item,i){
@@ -599,6 +606,13 @@ html[data-theme="dark"] .topbar .links a:hover{color:#cde2ff}
      heroPoster.querySelector("small").textContent=item.note;
      heroPoster.classList.toggle("has-artwork",Boolean(item.image));
      heroArt.alt=item.imageAlt||"";
+     heroArt.width=item.imageWidth||1920;
+     heroArt.height=item.imageHeight||1080;
+     heroPoster.classList.toggle("forge-artwork",Boolean(item.wordmark));
+     if(item.wordmark && heroWordmark.getAttribute("src")!==item.wordmark){
+       heroWordmark.classList.remove("is-loaded");
+       heroWordmark.src=item.wordmark;
+     }
      if(item.image && heroArt.getAttribute("src")!==item.image){
        heroArt.classList.remove("is-loaded");
        heroArt.src=item.image;
@@ -629,9 +643,10 @@ html[data-theme="dark"] .topbar .links a:hover{color:#cde2ff}
  const prefersReduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
  const stage=document.getElementById('gallery-stage'),view=document.querySelector('.gallery-viewport');
  const number=document.getElementById('gallery-count'),bar=document.getElementById('gallery-timer'),pauseButton=document.getElementById('gallery-pause');
- stage.innerHTML=works.map((w,i)=>'<div class="gallery-tile" data-index="'+i+'"><div class="shot">'+
+ stage.innerHTML=works.map((w,i)=>'<div class="gallery-tile" data-index="'+i+'"><div class="shot'+(w.wordmark?' forge-artwork':'')+'">'+
    (w.kind==="poster"?'<div class="gallery-poster"><strong>'+w.name+'</strong><span>'+w.tagline+'</span><small>'+w.note+'</small></div>'+
-    (w.image?'<img class="product-poster-art" src="'+w.image+'" alt="'+w.imageAlt+'" width="1920" height="1080" loading="lazy" decoding="async">':''):
+    (w.image?'<img class="product-poster-art" src="'+w.image+'" alt="'+w.imageAlt+'" width="'+(w.imageWidth||1920)+'" height="'+(w.imageHeight||1080)+'" loading="lazy" decoding="async">':'')+
+    (w.wordmark?'<img class="product-poster-art forge-wordmark" src="'+w.wordmark+'" alt="枢密院" width="900" height="676" loading="lazy" decoding="async">':''):
    '<img src="'+w.image+'" alt="'+w.name+'公开页面截图" width="1280" height="800" loading="lazy" decoding="async">')+
    '</div><div class="label"><b>'+w.name+'</b></div><a href="'+w.href+'" '+(w.href[0]==="#"?'':'target="_blank" rel="noopener noreferrer"')+' aria-label="打开'+w.name+'"></a></div>').join('');
  const els=Array.from(stage.querySelectorAll('.gallery-tile'));
